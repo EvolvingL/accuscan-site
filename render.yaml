@@ -1,0 +1,13 @@
+services:
+  # AccuScan marketing site — Node/Express static server (mirrors AccuQuote).
+  - type: web
+    name: accuscan
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+    autoDeploy: true

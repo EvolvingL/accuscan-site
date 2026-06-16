@@ -1,0 +1,28 @@
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / SPM
+Pods/
+.build/
+
+# macOS
+.DS_Store
+*.swp
+
+# Secrets — never commit
+*-firebase-adminsdk-*.json
+Secrets.xcconfig
+APIKeys.swift
+.env
+
+# Node
+node_modules/
+*.xcuserstate
+**/xcuserdata/

@@ -1,0 +1,16 @@
+{
+  "name": "accuscan-site",
+  "version": "1.0.0",
+  "description": "AccuScan marketing site — measure any space with your iPhone.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
